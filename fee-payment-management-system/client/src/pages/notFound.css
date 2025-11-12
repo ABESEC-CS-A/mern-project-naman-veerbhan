@@ -1,0 +1,22 @@
+.not-found-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  gap: 16px;
+  background: #0f172a;
+  color: #f8fafc;
+  text-align: center;
+}
+
+.not-found-page h1 {
+  font-size: clamp(64px, 15vw, 160px);
+  margin: 0;
+  letter-spacing: 8px;
+}
+
+.not-found-page a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
